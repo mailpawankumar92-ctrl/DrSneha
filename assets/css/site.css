@@ -1100,3 +1100,33 @@ h3 {
     transition: none !important;
   }
 }
+
+/* Enquiry form */
+.enquiry-wrap { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 2rem; align-items: start; }
+.enquiry-form { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-soft); padding: clamp(1.2rem, 3vw, 2rem); }
+.enquiry-form fieldset { border: 0; margin: 0 0 1.6rem; padding: 0; min-width: 0; }
+.enquiry-form .step-title { display: flex; align-items: center; gap: .6rem; font-size: 1.15rem; font-weight: 700; color: var(--ink); margin-bottom: .9rem; padding: 0; }
+.enquiry-form .step-num { display: inline-grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--blue); color: var(--ink); font-size: .85rem; font-weight: 800; flex: none; }
+.enquiry-form .q { display: block; font-weight: 600; color: var(--ink); margin: 1rem 0 .45rem; }
+.enquiry-form .opt { font-weight: 400; color: var(--muted); font-size: .9em; }
+.enquiry-form .hint { display: block; color: var(--muted); font-size: .88rem; margin: -.2rem 0 .5rem; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.chip { position: relative; cursor: pointer; }
+.chip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.chip span { display: inline-block; padding: .5rem .85rem; border: 1px solid var(--line); border-radius: 999px; background: var(--soft-2); color: var(--ink); font-size: .93rem; line-height: 1.3; transition: background 120ms ease, border-color 120ms ease; }
+.chip:hover span { border-color: var(--teal); }
+.chip input:checked + span { background: var(--blue); border-color: var(--teal); font-weight: 600; }
+.chip input:focus-visible + span { outline: 3px solid var(--blue-dark); outline-offset: 2px; }
+.enquiry-form input[type="text"], .enquiry-form input[type="email"], .enquiry-form input[type="tel"] { width: 100%; padding: .75rem .85rem; border: 1px solid #d9c98f; border-radius: 8px; font: inherit; color: var(--ink); background: var(--white); }
+.enquiry-form input:focus-visible { outline: 3px solid var(--blue-dark); outline-offset: 1px; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; }
+.privacy-note { background: var(--sage); border-left: 4px solid var(--blue-dark); border-radius: 6px; padding: .7rem .9rem; font-size: .9rem; color: var(--ink); margin-top: .7rem; }
+.check-line { display: flex; gap: .6rem; align-items: flex-start; margin-top: 1rem; cursor: pointer; }
+.check-line input { width: 1.15rem; height: 1.15rem; margin-top: .2rem; accent-color: var(--blue-dark); flex: none; }
+.enquiry-form .btn { width: 100%; font-size: 1.05rem; margin-top: 1.2rem; }
+.form-reassure { font-size: .88rem; color: var(--muted); text-align: center; margin: .7rem 0 0; }
+.hidden-field { position: absolute; left: -9999px; }
+.next-steps { counter-reset: ns; list-style: none; padding: 0; margin: 0; }
+.next-steps li { counter-increment: ns; position: relative; padding: 0 0 1rem 2.6rem; }
+.next-steps li::before { content: counter(ns); position: absolute; left: 0; top: 0; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--blue); display: grid; place-items: center; font-weight: 800; font-size: .85rem; }
+@media (max-width: 860px) { .enquiry-wrap { grid-template-columns: 1fr; } .field-row { grid-template-columns: 1fr; } }
