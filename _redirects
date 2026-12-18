@@ -9,7 +9,10 @@ http://drsnehagoyal.com/*        https://drsnehagoyal.com/:splat  301!
 /services.html                   /services                                   301!
 /contact.html                    /contact                                    301!
 /adhd-assessment-melbourne.html  /adhd-assessment-melbourne                  301!
+/hindi-speaking-psychologist-melbourne.html  /hindi-speaking-psychologist-melbourne  301!
 /blog/index.html                 /blog/                                      301!
+/thank-you.html                  /thank-you                                  301!
+/privacy.html                    /privacy                                    301!
 /blog/adhd-psychologist-melbourne.html             /blog/adhd-psychologist-melbourne             301!
 /blog/adult-adhd-diagnosis-melbourne.html          /blog/adult-adhd-diagnosis-melbourne          301!
 /blog/adhd-in-women-melbourne.html                 /blog/adhd-in-women-melbourne                 301!
@@ -20,6 +23,11 @@ http://drsnehagoyal.com/*        https://drsnehagoyal.com/:splat  301!
 /blog/panic-disorder-adhd-melbourne.html           /blog/panic-disorder-adhd-melbourne           301!
 /blog/perfectionism-addiction-adhd-melbourne.html  /blog/perfectionism-addiction-adhd-melbourne  301!
 /blog/trauma-adhd-melbourne.html                   /blog/trauma-adhd-melbourne                   301!
+/blog/international-student-stress-melbourne.html  /blog/international-student-stress-melbourne  301!
+/blog/mental-health-stigma-indian-families.html    /blog/mental-health-stigma-indian-families    301!
+/blog/adjusting-after-migration-melbourne.html     /blog/adjusting-after-migration-melbourne     301!
+/blog/family-pressure-study-career.html            /blog/family-pressure-study-career            301!
+/blog/adhd-indian-adults-melbourne.html            /blog/adhd-indian-adults-melbourne            301!
 
 # Legacy flat and single-page URLs (straight to the final URL, no chains).
 /blog.html                       /blog/                                      301
@@ -27,6 +35,8 @@ http://drsnehagoyal.com/*        https://drsnehagoyal.com/:splat  301!
 /adhd                            /adhd-assessment-melbourne                  301
 /adhd-assessment                 /adhd-assessment-melbourne                  301
 /adhd-psychologist-melbourne     /adhd-assessment-melbourne                  301
+/indian-psychologist-melbourne   /hindi-speaking-psychologist-melbourne      301
+/hindi-psychologist-melbourne    /hindi-speaking-psychologist-melbourne      301
 /favicon.ico                     /favicon.svg                                200
 
 # Missing pages: Netlify serves /404.html with status 404 automatically.

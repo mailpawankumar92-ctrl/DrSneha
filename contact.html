@@ -17,7 +17,7 @@
     "image": "https://drsnehagoyal.com/dr-sneha-goyal.jpg",
     "description": "Clinical psychology appointments for ADHD assessment, ADHD therapy, anxiety, depression and executive function support in Melbourne CBD and via telehealth.",
     "telephone": "+61396639168",
-    "email": "sneha@enableworkplace.com.au",
+    "email": "sneha@enableworkplace.net.au",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Suite 6, Level 2, 156 Collins Street",
@@ -43,10 +43,10 @@
   <header class="site-header">
     <div class="nav" aria-label="Main navigation">
       <a class="brand" href="/"><span class="brand-mark">SG</span><span class="brand-text"><span class="brand-name">Dr. Sneha Goyal</span><span class="brand-role">Clinical Psychologist, Melbourne CBD</span></span></a>
-      <ul class="nav-links"><li><a href="/about">About</a></li><li><a href="/services">Services</a></li><li><a href="/adhd-assessment-melbourne">ADHD Assessment</a></li><li><a href="/blog/">Resources</a></li><li><a href="/contact" aria-current="page">Contact</a></li></ul>
+      <ul class="nav-links"><li><a href="/about">About</a></li><li><a href="/services">Services</a></li><li><a href="/adhd-assessment-melbourne">ADHD Assessment</a></li><li><a href="/blog/">Resources</a></li><li><a href="/hindi-speaking-psychologist-melbourne">Hindi Sessions</a></li><li><a href="/contact" aria-current="page">Contact</a></li></ul>
       <div class="nav-actions"><a class="btn btn-primary desktop-cta" href="https://www.psychologytoday.com/au/counselling/sneha-goyal-melbourne-vic/1431449" target="_blank" rel="noopener">Book Appointment</a><button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle><span></span></button></div>
     </div>
-    <div class="mobile-panel" data-mobile-panel><nav aria-label="Mobile navigation"><a href="/about">About</a><a href="/services">Services</a><a href="/adhd-assessment-melbourne">ADHD Assessment</a><a href="/blog/">Resources</a><a href="/contact">Contact</a><a href="https://www.psychologytoday.com/au/counselling/sneha-goyal-melbourne-vic/1431449" target="_blank" rel="noopener">Book Appointment</a></nav></div>
+    <div class="mobile-panel" data-mobile-panel><nav aria-label="Mobile navigation"><a href="/about">About</a><a href="/services">Services</a><a href="/adhd-assessment-melbourne">ADHD Assessment</a><a href="/blog/">Resources</a><a href="/hindi-speaking-psychologist-melbourne">Hindi Sessions</a><a href="/contact">Contact</a><a href="https://www.psychologytoday.com/au/counselling/sneha-goyal-melbourne-vic/1431449" target="_blank" rel="noopener">Book Appointment</a></nav></div>
   </header>
 
   <main id="main">
@@ -55,7 +55,7 @@
         <div>
           <p class="eyebrow">Contact and booking</p>
           <h1>Book an appointment in Melbourne CBD or via telehealth</h1>
-          <p class="lead">Book through Psychology Today, send an enquiry or call the clinic. If you are unsure what to book, describe your main concern and the team can help route you.</p>
+          <p class="lead">Book through Psychology Today, <a href="#enquiry">send an enquiry</a> or call the clinic. If you are unsure what to book, describe your main concern and the team can help route you.</p>
           <div class="hero-meta">
             <span>Melbourne CBD</span>
             <span>Telehealth available</span>
@@ -72,7 +72,122 @@
             <li><strong>03</strong><span>Attend in person or via telehealth</span></li>
           </ul>
           <a class="btn btn-secondary" href="https://www.psychologytoday.com/au/counselling/sneha-goyal-melbourne-vic/1431449" target="_blank" rel="noopener">Book via Psychology Today</a>
+          <a class="btn btn-primary" href="#enquiry" style="margin-top:.6rem;">Send an enquiry</a>
         </aside>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="enquiry">
+      <div class="container">
+        <p class="eyebrow">Send an enquiry</p>
+        <h2>Tell us what you need. It takes about 2 minutes.</h2>
+        <p class="lead narrow">Most choices are one click. If you are not sure about something, choose "Not sure". Many people are not sure what they need when they first make contact, and that is fine.</p>
+        <div class="enquiry-wrap">
+          <form class="enquiry-form" name="enquiry" method="POST" action="/thank-you" data-netlify="true" netlify-honeypot="company">
+            <input type="hidden" name="form-name" value="enquiry">
+            <p class="hidden-field"><label>Leave this empty: <input name="company" tabindex="-1" autocomplete="off"></label></p>
+
+            <fieldset>
+              <legend class="step-title"><span class="step-num">1</span>What would you like help with?</legend>
+              <span class="hint">Choose all that apply.</span>
+              <div class="chips">
+                <label class="chip"><input type="checkbox" name="topics[]" value="ADHD assessment"><span>ADHD assessment</span></label>
+                <label class="chip"><input type="checkbox" name="topics[]" value="ADHD support or coaching"><span>ADHD support or coaching</span></label>
+                <label class="chip"><input type="checkbox" name="topics[]" value="Anxiety or stress"><span>Anxiety or stress</span></label>
+                <label class="chip"><input type="checkbox" name="topics[]" value="Low mood"><span>Low mood</span></label>
+                <label class="chip"><input type="checkbox" name="topics[]" value="Relationship or couples"><span>Relationship or couples</span></label>
+                <label class="chip"><input type="checkbox" name="topics[]" value="Family concerns"><span>Family concerns</span></label>
+                <label class="chip"><input type="checkbox" name="topics[]" value="Study or work pressure"><span>Study or work pressure</span></label>
+                <label class="chip"><input type="checkbox" name="topics[]" value="Trauma"><span>Trauma</span></label>
+                <label class="chip"><input type="checkbox" name="topics[]" value="Not sure yet"><span>Not sure yet</span></label>
+              </div>
+              <label class="q" for="note">Anything else, in one line <span class="opt">(optional)</span></label>
+              <input type="text" id="note" name="note" maxlength="150" placeholder="For example: I would like to talk to someone in Hindi">
+              <p class="privacy-note">Please do not share detailed health information here. You can talk about it privately in your first session. <a href="/privacy">How we protect your information</a>.</p>
+
+              <span class="q" id="q-session">How would you like your sessions?</span>
+              <div class="chips" role="radiogroup" aria-labelledby="q-session">
+                <label class="chip"><input type="radio" name="session" value="In person, Melbourne CBD"><span>In person, Melbourne CBD</span></label>
+                <label class="chip"><input type="radio" name="session" value="Online (telehealth)"><span>Online (telehealth)</span></label>
+                <label class="chip"><input type="radio" name="session" value="No preference" checked><span>No preference</span></label>
+              </div>
+
+              <span class="q" id="q-lang">Preferred language <span class="opt">(optional)</span></span>
+              <div class="chips" role="radiogroup" aria-labelledby="q-lang">
+                <label class="chip"><input type="radio" name="language" value="English"><span>English</span></label>
+                <label class="chip"><input type="radio" name="language" value="Hindi"><span>Hindi</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend class="step-title"><span class="step-num">2</span>Referral and payment</legend>
+              <span class="q" id="q-gp">Do you have a GP referral?</span>
+              <span class="hint">You do not need a referral to enquire. For Medicare rebates, you need a Mental Health Treatment Plan from your GP.</span>
+              <div class="chips" role="radiogroup" aria-labelledby="q-gp">
+                <label class="chip"><input type="radio" name="gp-referral" value="Yes"><span>Yes</span></label>
+                <label class="chip"><input type="radio" name="gp-referral" value="Not yet"><span>Not yet</span></label>
+                <label class="chip"><input type="radio" name="gp-referral" value="Not sure"><span>Not sure</span></label>
+              </div>
+
+              <span class="q" id="q-pay">How do you plan to pay?</span>
+              <span class="hint">You can change this later. The clinic can explain your options.</span>
+              <div class="chips" role="radiogroup" aria-labelledby="q-pay">
+                <label class="chip"><input type="radio" name="payment" value="Medicare (with GP plan)"><span>Medicare (with GP plan)</span></label>
+                <label class="chip"><input type="radio" name="payment" value="Private health insurance"><span>Private health insurance</span></label>
+                <label class="chip"><input type="radio" name="payment" value="OSHC (international student)"><span>OSHC (international student)</span></label>
+                <label class="chip"><input type="radio" name="payment" value="NDIS"><span>NDIS</span></label>
+                <label class="chip"><input type="radio" name="payment" value="WorkCover or TAC"><span>WorkCover or TAC</span></label>
+                <label class="chip"><input type="radio" name="payment" value="Paying myself"><span>Paying myself</span></label>
+                <label class="chip"><input type="radio" name="payment" value="Not sure yet"><span>Not sure yet</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend class="step-title"><span class="step-num">3</span>How can we reach you?</legend>
+              <label class="q" for="name">Your name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+              <div class="field-row">
+                <div>
+                  <label class="q" for="email">Email</label>
+                  <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+                <div>
+                  <label class="q" for="phone">Phone <span class="opt">(optional)</span></label>
+                  <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel">
+                </div>
+              </div>
+
+              <span class="q" id="q-method">Best way to contact you</span>
+              <div class="chips" role="radiogroup" aria-labelledby="q-method">
+                <label class="chip"><input type="radio" name="contact-method" value="Email" checked><span>Email</span></label>
+                <label class="chip"><input type="radio" name="contact-method" value="Phone call"><span>Phone call</span></label>
+                <label class="chip"><input type="radio" name="contact-method" value="Text message"><span>Text message</span></label>
+              </div>
+
+              <span class="q">Best time to contact you <span class="opt">(weekdays)</span></span>
+              <div class="chips">
+                <label class="chip"><input type="checkbox" name="contact-time[]" value="Morning"><span>Morning</span></label>
+                <label class="chip"><input type="checkbox" name="contact-time[]" value="Afternoon"><span>Afternoon</span></label>
+                <label class="chip"><input type="checkbox" name="contact-time[]" value="Any time"><span>Any time</span></label>
+              </div>
+            </fieldset>
+
+            <button class="btn btn-primary" type="submit">Send my enquiry</button>
+            <p class="form-reassure">No payment or commitment needed to enquire. Most enquiries receive a reply within 1-2 business days.</p>
+            <p class="form-reassure">By sending this form, you agree that we can use your details to reply to your enquiry. The form is stored by our website host and emailed to Dr. Goyal. Read our <a href="/privacy">privacy policy</a>.</p>
+          </form>
+
+          <aside class="card">
+            <h3>What happens next</h3>
+            <ol class="next-steps">
+              <li>Dr. Goyal reads your enquiry.</li>
+              <li>You get a reply by your chosen method, usually within 1-2 business days.</li>
+              <li>You choose a time, in person or online, in Hindi or English.</li>
+            </ol>
+            <p class="small-note">Prefer to book now? <a href="https://www.psychologytoday.com/au/counselling/sneha-goyal-melbourne-vic/1431449" target="_blank" rel="noopener">Book via Psychology Today</a> or call <a href="tel:+61396639168">(03) 9663 9168</a>.</p>
+            <p class="small-note">This form is not for emergencies. If you need urgent help, call 000 or Lifeline on 13 11 14.</p>
+          </aside>
+        </div>
       </div>
     </section>
 
@@ -85,11 +200,11 @@
             <div class="cta-row">
               <a class="btn btn-primary" href="https://www.psychologytoday.com/au/counselling/sneha-goyal-melbourne-vic/1431449" target="_blank" rel="noopener">Book via Psychology Today</a>
               <a class="btn btn-secondary" href="https://www.hotdoc.com.au/medical-centres/melbourne-VIC-3000/enable-workplace-consulting/doctors/sneha-goyal" target="_blank" rel="noopener">HotDoc profile</a>
-              <a class="btn btn-secondary" href="mailto:sneha@enableworkplace.com.au">Email Dr. Goyal</a>
+              <a class="btn btn-secondary" href="mailto:sneha@enableworkplace.net.au">Email Dr. Goyal</a>
             </div>
           </div>
           <div class="grid grid-2">
-            <div class="card contact-method"><h3>Email</h3><a href="mailto:sneha@enableworkplace.com.au">sneha@enableworkplace.com.au</a><p class="small-note">Most enquiries receive a reply within 1-2 business days.</p></div>
+            <div class="card contact-method"><h3>Email</h3><a href="mailto:sneha@enableworkplace.net.au">sneha@enableworkplace.net.au</a><p class="small-note">Most enquiries receive a reply within 1-2 business days.</p></div>
             <div class="card contact-method"><h3>Phone</h3><a href="tel:+61396639168">(03) 9663 9168</a><p class="small-note">Call or email to enquire about appointments.</p></div>
             <div class="card contact-method"><h3>Location</h3><p class="muted">Suite 6, Level 2, 156 Collins Street, Melbourne VIC 3000.</p></div>
             <div class="card contact-method"><h3>Availability</h3><p class="muted">Weekday appointments and telehealth are available. Confirm current times when booking.</p></div>
@@ -123,7 +238,7 @@
   </main>
 
   <div class="mobile-sticky-cta"><a class="btn btn-primary" href="https://www.psychologytoday.com/au/counselling/sneha-goyal-melbourne-vic/1431449" target="_blank" rel="noopener">Book via Psychology Today</a></div>
-  <footer class="footer"><div class="container footer-grid"><div><div class="footer-brand">Dr. Sneha Goyal</div><p class="footer-small">Clinical Psychologist at Enable Workplace Consulting, Melbourne CBD. General information only.</p></div><div class="footer-small"><p><a href="/adhd-assessment-melbourne">ADHD Assessment Melbourne</a></p><p><a href="/services">Services</a></p></div></div></footer>
+  <footer class="footer"><div class="container footer-grid"><div><div class="footer-brand">Dr. Sneha Goyal</div><p class="footer-small">Clinical Psychologist at Enable Workplace Consulting, Melbourne CBD. General information only.</p></div><div class="footer-small"><p><a href="/adhd-assessment-melbourne">ADHD Assessment Melbourne</a></p><p><a href="/services">Services</a></p><p><a href="/hindi-speaking-psychologist-melbourne">Hindi-Speaking Psychologist Melbourne</a></p><p><a href="/privacy">Privacy policy</a></p></div></div></footer>
   <script src="/assets/js/site.js" defer></script>
 </body>
 </html>
