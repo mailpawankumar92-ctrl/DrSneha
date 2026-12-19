@@ -16,20 +16,77 @@
   };
 
   if (toggle && panel) {
+    var setMenu = function (open) {
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      panel.classList.toggle("open", open);
+      document.body.classList.toggle("menu-open", open);
+    };
+
     toggle.addEventListener("click", function () {
-      var open = toggle.getAttribute("aria-expanded") === "true";
-      toggle.setAttribute("aria-expanded", String(!open));
-      panel.classList.toggle("open", !open);
-      document.body.classList.toggle("menu-open", !open);
+      setMenu(toggle.getAttribute("aria-expanded") !== "true");
     });
 
     panel.addEventListener("click", function (event) {
-      if (event.target.tagName === "A") {
-        toggle.setAttribute("aria-expanded", "false");
-        panel.classList.remove("open");
-        document.body.classList.remove("menu-open");
+      if (event.target.closest && event.target.closest("a")) setMenu(false);
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && panel.classList.contains("open")) {
+        setMenu(false);
+        toggle.focus();
       }
     });
+
+    window.addEventListener("resize", function () {
+      if (window.innerWidth >= 980 && panel.classList.contains("open")) setMenu(false);
+    });
+  }
+
+  var sticky = document.querySelector(".mobile-sticky-cta");
+  var heroCta = document.querySelector('.hero .btn-primary[href="/contact"], .page-hero .btn-primary[href="/contact"]');
+  if (sticky && heroCta && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      sticky.classList.toggle("is-hidden", entries[0].isIntersecting);
+    }).observe(heroCta);
+  }
+
+  // On phones, fold the cards in [data-fold] sections to their headings.
+  var foldCards = document.querySelectorAll("[data-fold] .card");
+  var phone = window.matchMedia("(max-width: 559px)");
+  var setFolds = function () {
+    foldCards.forEach(function (card, index) {
+      var heading = card.querySelector("h3");
+      var text = card.querySelector("p");
+      if (!heading || !text) return;
+      var button = heading.querySelector(".fold-button");
+      if (phone.matches && !button) {
+        button = document.createElement("button");
+        button.type = "button";
+        button.className = "fold-button";
+        button.textContent = heading.textContent;
+        text.id = text.id || "fold-" + index;
+        button.setAttribute("aria-expanded", "false");
+        button.setAttribute("aria-controls", text.id);
+        heading.textContent = "";
+        heading.appendChild(button);
+        text.hidden = true;
+        card.classList.add("fold-card");
+        button.addEventListener("click", function () {
+          var open = button.getAttribute("aria-expanded") === "true";
+          button.setAttribute("aria-expanded", String(!open));
+          text.hidden = open;
+        });
+      } else if (!phone.matches && button) {
+        heading.textContent = button.textContent;
+        text.hidden = false;
+        card.classList.remove("fold-card");
+      }
+    });
+  };
+  if (foldCards.length) {
+    setFolds();
+    if (phone.addEventListener) phone.addEventListener("change", setFolds);
   }
 
   document.addEventListener("click", function (event) {
