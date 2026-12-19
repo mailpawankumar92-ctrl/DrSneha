@@ -7,11 +7,11 @@ Static website for Dr. Sneha Goyal, Clinical Psychologist at Enable Workplace Co
 ```text
 index.html                         Home page
 about.html                         About Dr. Goyal
-services.html                      Services, process, fees and funding guidance
+services.html                      Services, process and payment options
 adhd-assessment-melbourne.html     SEO landing page for ADHD assessment and ADHD psychologist Melbourne
 contact.html                       Booking, contact details and Google Maps embed
 blog/
-  index.html                       Resources listing and editorial plan
+  index.html                       Resources listing
   *.html                           Existing long-form ADHD and mental health articles
 assets/
   css/site.css                     Shared mobile-first design system
@@ -34,7 +34,7 @@ Netlify settings:
 
 ## SEO Notes
 
-- Primary conversion page: `/adhd-assessment-melbourne.html`
+- Primary conversion page: `/adhd-assessment-melbourne`
 - Priority local keywords: `ADHD psychologist Melbourne`, `ADHD assessment Melbourne`, `adult ADHD diagnosis Melbourne`, `ADHD therapy Melbourne`
 - Submit sitemap in Google Search Console: `https://drsnehagoyal.com/sitemap.xml`
 - The mobile experience uses system fonts, responsive local images and delayed analytics loading to improve PageSpeed.

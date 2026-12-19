@@ -13,7 +13,6 @@
   <meta property="og:url" content="https://drsnehagoyal.com/">
   <meta property="og:image" content="https://drsnehagoyal.com/dr-sneha-goyal.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="preload" href="/dr-sneha-goyal.jpg" as="image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/css/site.css">
   <script type="application/ld+json">
@@ -36,7 +35,7 @@
       "addressCountry": "AU"
     },
     "areaServed": ["Melbourne", "Melbourne CBD", "Victoria"],
-    "medicalSpecialty": ["Clinical psychology", "ADHD assessment", "ADHD therapy"],
+    "knowsAbout": ["Clinical psychology", "ADHD assessment", "ADHD therapy"],
     "hasMap": "https://www.google.com/maps?q=156%20Collins%20Street%20Melbourne%20VIC%203000",
     "availableLanguage": ["English", "Hindi"],
     "employee": {
@@ -65,35 +64,35 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="nav" aria-label="Main navigation">
-      <a class="brand" href="/" aria-label="Dr. Sneha Goyal home">
-        <span class="brand-mark">SG</span>
+    <div class="nav">
+      <a class="brand" href="/" aria-label="Dr. Sneha Goyal, Clinical Psychologist, home page">
+        <span class="brand-mark" aria-hidden="true">SG</span>
         <span class="brand-text">
           <span class="brand-name">Dr. Sneha Goyal</span>
           <span class="brand-role">Clinical Psychologist, Melbourne CBD</span>
         </span>
       </a>
-      <ul class="nav-links">
-        <li><a href="/about">About</a></li>
-        <li><a href="/services">Services</a></li>
-        <li><a href="/adhd-assessment-melbourne">ADHD Assessment</a></li>
-        <li><a href="/blog/">Resources</a></li>
-        <li><a href="/hindi-speaking-psychologist-melbourne">Hindi Sessions</a></li><li><a href="/contact">Contact</a></li>
-      </ul>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="/about">About</a></li>
+          <li><a href="/services">Services</a></li>
+          <li><a href="/adhd-assessment-melbourne">ADHD Assessment</a></li>
+          <li><a href="/blog/">Resources</a></li>
+        </ul>
+      </nav>
       <div class="nav-actions">
-        <a class="btn btn-primary desktop-cta" href="https://www.psychologytoday.com/au/counselling/sneha-goyal-melbourne-vic/1431449" target="_blank" rel="noopener">Book Appointment</a>
-        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle><span></span></button>
+        <a class="btn btn-primary desktop-cta" href="/contact">Book or enquire</a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle><span></span></button>
       </div>
     </div>
-    <div class="mobile-panel" data-mobile-panel>
+    <div class="mobile-panel" id="mobile-menu" data-mobile-panel>
       <nav aria-label="Mobile navigation">
         <a href="/about">About</a>
         <a href="/services">Services</a>
         <a href="/adhd-assessment-melbourne">ADHD Assessment</a>
         <a href="/blog/">Resources</a>
-        <a href="/hindi-speaking-psychologist-melbourne">Hindi Sessions</a>
-        <a href="/contact">Contact</a>
-        <a href="https://www.psychologytoday.com/au/counselling/sneha-goyal-melbourne-vic/1431449" target="_blank" rel="noopener">Book Appointment</a>
+        <a class="panel-cta" href="/contact">Book or enquire</a>
+        <a href="tel:+61396639168">Call (03) 9663 9168</a>
       </nav>
     </div>
   </header>
@@ -103,138 +102,99 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">ADHD psychologist Melbourne</p>
-          <h1>ADHD-focused Clinical Psychologist in Melbourne</h1>
-          <p class="lead">Get clarity, practical support and evidence-based care for ADHD symptoms, executive dysfunction, burnout, anxiety and emotional overwhelm.</p>
+          <div class="hero-head">
+            <h1>Dr. Sneha Goyal, Clinical Psychologist in Melbourne</h1>
+            <img class="hero-face" src="/assets/img/dr-sneha-goyal-portrait.jpg" width="360" height="468" alt="Dr. Sneha Goyal" loading="lazy" decoding="async">
+          </div>
+          <p class="lead">Assessment and therapy for ADHD, anxiety, low mood, burnout and relationships. In Melbourne CBD or by telehealth.</p>
           <div class="hero-cta-row">
-            <a class="btn btn-primary" href="https://www.psychologytoday.com/au/counselling/sneha-goyal-melbourne-vic/1431449" target="_blank" rel="noopener">Book an Appointment</a>
-            <a class="btn btn-secondary" href="/adhd-assessment-melbourne">Start your ADHD assessment today</a>
+            <a class="btn btn-primary" href="/contact">Book or enquire</a>
+            <a class="btn btn-secondary" href="/adhd-assessment-melbourne">How ADHD assessment works</a>
           </div>
-          <div class="trust-strip" aria-label="Trust signals">
-            <span class="trust-pill">AHPRA registered Clinical Psychologist</span>
-            <span class="trust-pill">Enable Workplace Consulting</span>
-            <span class="trust-pill">Medicare provider</span>
-            <span class="trust-pill">Telehealth available</span>
-            <span class="trust-pill">English and Hindi</span>
-            <span class="trust-pill">PhD, NIMHANS Bengaluru</span>
-          </div>
+          <p class="call-line">Or call the clinic on <a href="tel:+61396639168">(03) 9663 9168</a></p>
+          <ul class="trust-strip" aria-label="Registration and training">
+            <li class="trust-pill">AHPRA-registered Clinical Psychologist</li>
+            <li class="trust-pill">PhD, NIMHANS Bengaluru</li>
+            <li class="trust-pill">Gold Medal, NIMHANS, 2017</li>
+            <li class="trust-pill">Medicare provider</li>
+          </ul>
         </div>
         <div class="hero-media">
           <div class="photo-card">
-            <img src="/dr-sneha-goyal.jpg" width="720" height="1558" alt="Dr. Sneha Goyal, Clinical Psychologist in Melbourne CBD" fetchpriority="high" decoding="async">
+            <img src="/assets/img/dr-sneha-goyal-450.jpg" srcset="/assets/img/dr-sneha-goyal-720.jpg 333w, /assets/img/dr-sneha-goyal-450.jpg 450w, /dr-sneha-goyal.jpg 600w" sizes="(max-width: 559px) 205px, 260px" width="600" height="1298" alt="Dr. Sneha Goyal, Clinical Psychologist in Melbourne CBD" fetchpriority="high" decoding="async">
           </div>
           <div class="hero-note">
             <strong>Enable Workplace Consulting</strong>
-            <span class="muted">Suite 6, Level 2, 156 Collins Street. Support available for adults, adolescents, couples and families.</span>
+            <span class="muted">Suite 6, Level 2, 156 Collins Street, Melbourne CBD.</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section-tight">
+    <section class="section" id="services">
       <div class="container">
-        <div class="band">
-          <div>
-            <h2 style="font-size:1.45rem;margin-bottom:.35rem;">Feeling scattered, stuck or unsure where to start?</h2>
-            <p>Many people seek ADHD assessment after years of masking, missed deadlines, emotional spikes, anxiety or feeling capable but inconsistent.</p>
-          </div>
-          <a class="btn btn-secondary" href="/adhd-assessment-melbourne">Get clarity and support</a>
+        <p class="eyebrow">Services</p>
+        <h2>What do you need help with?</h2>
+        <div class="grid grid-3">
+          <article class="card service-card">
+            <h3>ADHD assessment</h3>
+            <p class="muted">For adults and adolescents. Includes a clinical interview, questionnaires, developmental history and clear feedback.</p>
+            <a class="btn btn-soft" href="/adhd-assessment-melbourne">ADHD assessment details</a>
+          </article>
+          <article class="card service-card">
+            <h3>ADHD therapy and support</h3>
+            <p class="muted">Help with planning, starting tasks, managing emotions, study, work and daily routines.</p>
+            <a class="btn btn-soft" href="/services#therapy">ADHD therapy details</a>
+          </article>
+          <article class="card service-card">
+            <h3>Anxiety, mood and relationships</h3>
+            <p class="muted">Therapy for anxiety, low mood, burnout, work stress, couples and family concerns.</p>
+            <a class="btn btn-soft" href="/services#secondary-services">Therapy details</a>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section section-blue" id="about">
       <div class="container split">
         <div>
-          <p class="eyebrow">Therapy in your language</p>
-          <h2>Sessions in Hindi or English</h2>
-          <p class="lead">Some things are easier to say in Hindi, and some in English. In sessions with Dr. Goyal you can use the language that feels most natural to you.</p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="/hindi-speaking-psychologist-melbourne">Hindi sessions</a>
-            <a class="btn btn-soft" href="/hindi-speaking-psychologist-melbourne#students">International students</a>
-          </div>
+          <p class="eyebrow">About Dr. Goyal</p>
+          <h2>Clinical training, with a calm and non-judgmental approach</h2>
+          <p class="lead">Dr. Sneha Goyal is an AHPRA-registered Clinical Psychologist at Enable Workplace Consulting in Melbourne CBD. She works with adults, adolescents, couples and families.</p>
+          <a class="btn btn-secondary" href="/about">About Dr. Goyal</a>
         </div>
         <div class="card">
+          <h3>Training and awards</h3>
           <ul class="check-list">
-            <li>Clinical Psychologist with a PhD and MPhil from NIMHANS, Bengaluru</li>
-            <li>Has lived and worked in India and Australia</li>
-            <li>Individuals, couples and families</li>
-            <li>In person in Melbourne CBD or by telehealth</li>
+            <li>PhD and MPhil in Clinical Psychology, NIMHANS, Bengaluru</li>
+            <li>M. V. Govindaswamy Award (Gold Medal), NIMHANS, 2017, presented by the President of India</li>
+            <li>Doctoral clinical work in adult ADHD, executive functions and emotion regulation</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section class="section section-soft">
+    <section class="section" id="how-it-works">
       <div class="container split">
         <div>
-          <p class="eyebrow">How Dr. Sneha helps</p>
-          <h2>ADHD care that is structured, warm and practical</h2>
-          <p class="lead">The goal is not to make you fit a rigid mould. It is to understand your attention profile, identify what is actually driving the difficulty, and build supports that work in real life.</p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="/services">View services</a>
-            <a class="btn btn-soft" href="/about">Meet Dr. Sneha</a>
-          </div>
-        </div>
-        <div class="grid">
-          <div class="card">
-            <h3>ADHD assessment</h3>
-            <p class="muted">Clinical interview, validated questionnaires, developmental history, differential diagnosis and written guidance where appropriate.</p>
-          </div>
-          <div class="card">
-            <h3>ADHD therapy and coaching</h3>
-            <p class="muted">Support for planning, task initiation, emotion regulation, habits, relationships, perfectionism and burnout cycles.</p>
-          </div>
-          <div class="card">
-            <h3>Related concerns</h3>
-            <p class="muted">Anxiety, low mood, trauma responses, panic, OCD patterns, work stress and relationship strain can be assessed alongside ADHD.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <p class="eyebrow">Quick navigation</p>
-        <h2>Choose the support you need</h2>
-        <div class="grid grid-3">
-          <article class="card service-card">
-            <div class="icon-box">01</div>
-            <h3>ADHD Assessment</h3>
-            <p class="muted">For adults, adolescents and parents seeking diagnostic clarity and next steps.</p>
-            <a class="btn btn-soft" href="/adhd-assessment-melbourne">Explore assessment</a>
-          </article>
-          <article class="card service-card">
-            <div class="icon-box">02</div>
-            <h3>Ongoing ADHD Support</h3>
-            <p class="muted">Evidence-based therapy and ADHD-adapted strategies for daily functioning.</p>
-            <a class="btn btn-soft" href="/services#therapy">View therapy</a>
-          </article>
-          <article class="card service-card">
-            <div class="icon-box">03</div>
-            <h3>Anxiety and Mood</h3>
-            <p class="muted">Support when anxiety, depression, stress or burnout overlap with attention difficulties.</p>
-            <a class="btn btn-soft" href="/services#secondary-services">See services</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-blue">
-      <div class="container split">
-        <div>
-          <p class="eyebrow">About Dr. Goyal</p>
-          <h2>Professional expertise with a calm, non-judgmental approach</h2>
-          <p class="lead">Dr. Sneha Goyal is an AHPRA-registered Clinical Psychologist practising at Enable Workplace Consulting in Melbourne CBD. Her APS profile lists expertise in adult ADHD, anxiety, mood concerns, addiction, personality, couples therapy and telehealth. She completed her MPhil and PhD in Clinical Psychology at NIMHANS, Bengaluru, where she received the M. V. Govindaswamy Award (Gold Medal), presented by the President of India. She offers <a href="/hindi-speaking-psychologist-melbourne">sessions in Hindi or English</a>.</p>
-          <div class="profile-links">
-            <a href="https://psychology.org.au/find-a-psychologist/psychologist/3a9d1fcee8c1cfe71651dd15c64ca880" target="_blank" rel="noopener">APS profile</a>
-            <a href="https://www.psychologytoday.com/au/counselling/sneha-goyal-melbourne-vic/1431449" target="_blank" rel="noopener">Psychology Today booking</a>
-            <a href="https://www.hotdoc.com.au/medical-centres/melbourne-VIC-3000/enable-workplace-consulting/doctors/sneha-goyal" target="_blank" rel="noopener">HotDoc</a>
-            <a href="https://www.enableworkplace.com.au/consultants" target="_blank" rel="noopener">Enable Workplace Consulting</a>
+          <p class="eyebrow">How it works</p>
+          <h2>Three steps to start</h2>
+          <div class="steps">
+            <div class="card step"><h3>Contact the clinic</h3><p class="muted">Send a short enquiry, book online or call. You do not need to know which service you need.</p></div>
+            <div class="card step"><h3>Meet Dr. Goyal</h3><p class="muted">You talk about your concerns and goals, in person or by telehealth.</p></div>
+            <div class="card step"><h3>Agree on a plan</h3><p class="muted">Dr. Goyal explains the options, for example assessment, therapy or a referral.</p></div>
           </div>
         </div>
         <div class="card">
-          <blockquote class="quote">A good assessment should help you understand yourself more clearly, not leave you feeling reduced to a label.</blockquote>
-          <p class="muted" style="margin-top:1rem;margin-bottom:0;">Care is confidential, collaborative and adapted to your goals, responsibilities and current capacity.</p>
+          <h3>Payment options</h3>
+          <ul class="check-list">
+            <li>Medicare rebates, if you are eligible and have a GP Mental Health Treatment Plan</li>
+            <li>Private health insurance, depending on your cover</li>
+            <li>Overseas Student Health Cover (OSHC), depending on your policy</li>
+            <li>WorkCover, TAC and Victims of Crime, with approval</li>
+            <li>Paying for sessions yourself</li>
+          </ul>
+          <p class="small-note card-foot"><a href="/services#payment">Read about payment options</a></p>
         </div>
       </div>
     </section>
@@ -242,16 +202,16 @@
     <section class="section section-soft">
       <div class="container">
         <p class="eyebrow">Resources</p>
-        <h2>Evidence-informed ADHD articles</h2>
+        <h2>Articles about ADHD and mental health</h2>
         <div class="grid grid-3 resources-grid">
           <article class="card article-card">
             <p class="article-meta">Adult ADHD</p>
             <a href="/blog/adult-adhd-diagnosis-melbourne"><h3>Adult ADHD symptoms and why diagnosis gets missed</h3></a>
-            <p class="muted">Signs adults often recognise after years of masking or overcompensating.</p>
+            <p class="muted">Signs that adults often notice after years of masking.</p>
           </article>
           <article class="card article-card">
-            <p class="article-meta">Differential diagnosis</p>
-            <a href="/blog/anxiety-adhd-melbourne"><h3>ADHD vs anxiety: how they overlap</h3></a>
+            <p class="article-meta">Anxiety</p>
+            <a href="/blog/anxiety-adhd-melbourne"><h3>ADHD and anxiety: how they overlap</h3></a>
             <p class="muted">Why worry, avoidance and executive dysfunction can look similar.</p>
           </article>
           <article class="card article-card">
@@ -261,45 +221,44 @@
           </article>
         </div>
         <div class="cta-row">
-          <a class="btn btn-primary" href="/blog/">Read resources</a>
+          <a class="btn btn-secondary" href="/blog/">All articles</a>
         </div>
       </div>
     </section>
 
     <section class="section">
-      <div class="container split">
-        <div>
-          <p class="eyebrow">Book</p>
-          <h2>Get clarity and support</h2>
-          <p class="lead">Book an appointment or <a href="/contact#enquiry">send a short enquiry</a>. If you are unsure whether ADHD assessment, therapy or another pathway is the right fit, Dr. Goyal can help you identify the next step.</p>
+      <div class="container">
+        <div class="band">
+          <div>
+            <h2 class="band-title">Not sure what you need?</h2>
+            <p>That is common. Send a short enquiry and the clinic can help you find a suitable next step.</p>
+          </div>
+          <a class="btn btn-secondary" href="/contact">Book or enquire</a>
         </div>
-        <div class="booking-panel" style="border:1px solid var(--line);box-shadow:var(--shadow-soft);">
-          <h3>Appointments</h3>
-          <p class="muted">In person at Enable Workplace Consulting, Melbourne CBD, or via telehealth.</p>
-          <a class="btn btn-primary" href="https://www.psychologytoday.com/au/counselling/sneha-goyal-melbourne-vic/1431449" target="_blank" rel="noopener">Book Appointment</a>
-          <p class="small-note" style="margin-top:.8rem;margin-bottom:0;">For crisis support, call 000, Lifeline 13 11 14 or Beyond Blue 1300 22 4636.</p>
-        </div>
+        <p class="small-note crisis-line">In an emergency, call 000. For crisis support, call Lifeline on 13 11 14 or Beyond Blue on 1300 22 4636.</p>
       </div>
     </section>
   </main>
 
-  <div class="mobile-sticky-cta">
-    <a class="btn btn-primary" href="https://www.psychologytoday.com/au/counselling/sneha-goyal-melbourne-vic/1431449" target="_blank" rel="noopener">Book via Psychology Today</a>
-  </div>
+  <div class="mobile-sticky-cta"><a class="btn btn-primary" href="/contact">Book or enquire</a><a class="btn btn-secondary" href="tel:+61396639168" aria-label="Call the clinic on (03) 9663 9168">Call</a></div>
 
   <footer class="footer">
     <div class="container footer-grid">
       <div>
         <div class="footer-brand">Dr. Sneha Goyal</div>
-        <p class="footer-small">Clinical Psychologist at Enable Workplace Consulting, Suite 6, Level 2, 156 Collins Street, Melbourne VIC 3000. English and Hindi. Telehealth available.</p>
-        <p class="footer-small">This website provides general information only and is not a substitute for individual clinical advice.</p>
+        <p class="footer-small">Clinical Psychologist at Enable Workplace Consulting<br>Suite 6, Level 2, 156 Collins Street, Melbourne VIC 3000</p>
+        <p class="footer-small footer-links"><a href="tel:+61396639168">(03) 9663 9168</a><a href="mailto:sneha@enableworkplace.net.au">sneha@enableworkplace.net.au</a></p>
+        <p class="footer-small">This website gives general information only. It is not a substitute for individual clinical advice. In an emergency, call 000. For crisis support, call Lifeline on 13 11 14.</p>
       </div>
-      <div class="footer-small">
-        <p><a href="https://www.psychologytoday.com/au/counselling/sneha-goyal-melbourne-vic/1431449" target="_blank" rel="noopener">Book Appointment</a></p>
-        <p><a href="/adhd-assessment-melbourne">ADHD Assessment Melbourne</a></p>
-        <p><a href="/blog/">ADHD Resources</a></p>
-        <p><a href="/hindi-speaking-psychologist-melbourne">Hindi-Speaking Psychologist Melbourne</a></p><p><a href="/privacy">Privacy policy</a></p>
-      </div>
+      <nav class="footer-small footer-links footer-nav" aria-label="Footer navigation">
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+        <a href="/adhd-assessment-melbourne">ADHD assessment Melbourne</a>
+        <a href="/services#payment">Payment options</a>
+        <a href="/blog/">Resources</a>
+        <a href="/contact">Book or enquire</a>
+        <a href="/privacy">Privacy policy</a>
+      </nav>
     </div>
   </footer>
   <script src="/assets/js/site.js" defer></script>
