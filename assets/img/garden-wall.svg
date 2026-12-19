@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400" preserveAspectRatio="xMidYMax slice">
+<style>.l{animation:g 1s cubic-bezier(.16,1,.3,1) both}@keyframes g{from{transform:scale(0)}}@media (prefers-reduced-motion:reduce){.l{animation:none}}</style>
+<defs>
+<pattern id="brick" width="96" height="48" patternUnits="userSpaceOnUse"><rect width="96" height="48" fill="#a3472f"/><rect x="48" width="48" height="24" fill="#ab4f36"/><rect x="24" y="24" width="48" height="24" fill="#98412b"/><path d="M0 1H96M0 25H96M1 0V24M49 0V24M25 24V48M73 24V48" stroke="#7f3625" stroke-width="2" fill="none"/></pattern>
+<pattern id="mortar" width="96" height="48" patternUnits="userSpaceOnUse"><path d="M0 1H96M0 25H96M1 0V24M49 0V24M25 24V48M73 24V48" stroke="#6b2d1e" stroke-width="2" fill="none"/></pattern>
+<g id="leaf"><path d="M0 0C24 -22 30 -74 10 -122C-16 -88 -22 -30 0 0Z"/><path d="M0 0C24 -22 30 -74 10 -122C8 -80 6 -36 0 0Z" fill="#1f4a4e" opacity=".16"/></g>
+<g id="gum"><circle r="17" fill="none" stroke="#f3a9a0" stroke-width="22" stroke-dasharray="3.2 2.2"/><circle r="28" fill="none" stroke="#ffe9a8" stroke-width="4" stroke-dasharray="3 5.7"/><circle r="8" fill="#e8c65a"/></g>
+<g id="wattle" fill="#fbd75f"><circle r="15"/><circle cx="26" cy="-13" r="12"/><circle cx="-23" cy="-18" r="12"/><circle cx="4" cy="-35" r="11"/><circle cx="-27" cy="13" r="10"/><circle cx="31" cy="15" r="10"/></g>
+</defs>
+<path d="M0 400V250C120 190 260 240 360 400ZM1600 400V230C1480 180 1330 240 1240 400Z" fill="#2f7f86"/>
+<path d="M60 400C40 280 90 160 210 70" fill="none" stroke="#f2dfb4" stroke-width="7.6" stroke-linecap="round"/>
+<g transform="translate(55.9 360) rotate(-52.1) scale(0.9)"><use class="l" href="#leaf" fill="#8fb58a" style="animation-delay:0.1s"/></g>
+<g transform="translate(57 320.3) rotate(55.4) scale(0.9)"><use class="l" href="#leaf" fill="#dfe3a6" style="animation-delay:0.1s"/></g>
+<g transform="translate(63.3 281.1) rotate(-37.1) scale(0.9)"><use class="l" href="#leaf" fill="#6fa39a" style="animation-delay:0.2s"/></g>
+<g transform="translate(74.8 242.6) rotate(70.3) scale(0.9)"><use class="l" href="#leaf" fill="#b9cf9c" style="animation-delay:0.2s"/></g>
+<g transform="translate(91.5 205.1) rotate(-22.4) scale(0.8)"><use class="l" href="#leaf" fill="#8fb58a" style="animation-delay:0.2s"/></g>
+<g transform="translate(113.3 168.9) rotate(84.5) scale(0.8)"><use class="l" href="#leaf" fill="#dfe3a6" style="animation-delay:0.3s"/></g>
+<g transform="translate(140.4 134.1) rotate(-8.9) scale(0.8)"><use class="l" href="#leaf" fill="#6fa39a" style="animation-delay:0.3s"/></g>
+<g transform="translate(172.6 101.1) rotate(97.3) scale(0.7)"><use class="l" href="#leaf" fill="#b9cf9c" style="animation-delay:0.3s"/></g>
+<g transform="translate(210 70) rotate(53.1) scale(0.7)"><use class="l" href="#leaf" fill="#8fb58a" style="animation-delay:0.4s"/></g>
+<path d="M190 400C210 320 260 260 350 220" fill="none" stroke="#f2dfb4" stroke-width="6.4" stroke-linecap="round"/>
+<g transform="translate(202.5 361.7) rotate(-27.6) scale(0.8)"><use class="l" href="#leaf" fill="#8fb58a" style="animation-delay:0.4s"/></g>
+<g transform="translate(220.4 326.7) rotate(81.7) scale(0.7)"><use class="l" href="#leaf" fill="#dfe3a6" style="animation-delay:0.5s"/></g>
+<g transform="translate(243.8 295) rotate(-8.8) scale(0.7)"><use class="l" href="#leaf" fill="#6fa39a" style="animation-delay:0.5s"/></g>
+<g transform="translate(273 266.7) rotate(100.4) scale(0.7)"><use class="l" href="#leaf" fill="#b9cf9c" style="animation-delay:0.5s"/></g>
+<g transform="translate(308.3 241.7) rotate(8.8) scale(0.6)"><use class="l" href="#leaf" fill="#8fb58a" style="animation-delay:0.6s"/></g>
+<g transform="translate(350 220) rotate(66) scale(0.6)"><use class="l" href="#leaf" fill="#dfe3a6" style="animation-delay:0.6s"/></g>
+<path d="M1540 400C1560 280 1510 160 1390 70" fill="none" stroke="#f2dfb4" stroke-width="7.6" stroke-linecap="round"/>
+<g transform="translate(1544.1 360) rotate(-47.9) scale(0.9)"><use class="l" href="#leaf" fill="#8fb58a" style="animation-delay:0.6s"/></g>
+<g transform="translate(1543 320.3) rotate(44.6) scale(0.9)"><use class="l" href="#leaf" fill="#dfe3a6" style="animation-delay:0.7s"/></g>
+<g transform="translate(1536.7 281.1) rotate(-62.9) scale(0.9)"><use class="l" href="#leaf" fill="#6fa39a" style="animation-delay:0.7s"/></g>
+<g transform="translate(1525.2 242.6) rotate(29.7) scale(0.9)"><use class="l" href="#leaf" fill="#b9cf9c" style="animation-delay:0.7s"/></g>
+<g transform="translate(1508.5 205.1) rotate(-77.6) scale(0.8)"><use class="l" href="#leaf" fill="#8fb58a" style="animation-delay:0.8s"/></g>
+<g transform="translate(1486.7 168.9) rotate(15.5) scale(0.8)"><use class="l" href="#leaf" fill="#dfe3a6" style="animation-delay:0.8s"/></g>
+<g transform="translate(1459.6 134.1) rotate(-91.1) scale(0.8)"><use class="l" href="#leaf" fill="#6fa39a" style="animation-delay:0.8s"/></g>
+<g transform="translate(1427.4 101.1) rotate(2.7) scale(0.7)"><use class="l" href="#leaf" fill="#b9cf9c" style="animation-delay:0.9s"/></g>
+<g transform="translate(1390 70) rotate(-53.1) scale(0.7)"><use class="l" href="#leaf" fill="#8fb58a" style="animation-delay:0.9s"/></g>
+<path d="M1410 400C1390 320 1340 260 1250 220" fill="none" stroke="#f2dfb4" stroke-width="6.4" stroke-linecap="round"/>
+<g transform="translate(1397.5 361.7) rotate(-72.4) scale(0.8)"><use class="l" href="#leaf" fill="#8fb58a" style="animation-delay:0.9s"/></g>
+<g transform="translate(1379.6 326.7) rotate(18.3) scale(0.7)"><use class="l" href="#leaf" fill="#dfe3a6" style="animation-delay:1s"/></g>
+<g transform="translate(1356.2 295) rotate(-91.2) scale(0.7)"><use class="l" href="#leaf" fill="#6fa39a" style="animation-delay:1s"/></g>
+<g transform="translate(1327 266.7) rotate(-0.4) scale(0.7)"><use class="l" href="#leaf" fill="#b9cf9c" style="animation-delay:1s"/></g>
+<g transform="translate(1291.7 241.7) rotate(-108.8) scale(0.6)"><use class="l" href="#leaf" fill="#8fb58a" style="animation-delay:1.1s"/></g>
+<g transform="translate(1250 220) rotate(-66) scale(0.6)"><use class="l" href="#leaf" fill="#dfe3a6" style="animation-delay:1.1s"/></g>
+<g transform="translate(130 320) rotate(0) scale(1.2)"><use class="l" href="#gum" style="animation-delay:1.2s"/></g>
+<g transform="translate(1470 320) rotate(0) scale(1.2)"><use class="l" href="#gum" style="animation-delay:1.2s"/></g>
+<g transform="translate(300 350) rotate(0) scale(1.1)"><use class="l" href="#wattle" style="animation-delay:1.2s"/></g>
+<g transform="translate(1300 350) rotate(0) scale(1.1)"><use class="l" href="#wattle" style="animation-delay:1.3s"/></g>
+<g transform="translate(40 230) rotate(0) scale(1)"><use class="l" href="#wattle" style="animation-delay:1.3s"/></g>
+<g transform="translate(1560 230) rotate(0) scale(1)"><use class="l" href="#wattle" style="animation-delay:1.3s"/></g>
+<rect width="1600" height="400" fill="url(#mortar)" opacity="0"/></svg>
