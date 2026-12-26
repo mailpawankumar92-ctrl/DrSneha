@@ -1,5 +1,9 @@
 /* Styles for drsnehagoyal.com: ink drawings, tram yellow, deep teal and brick. */
 
+/* Fonts, stored on this website. Both have the free SIL Open Font License. */
+@font-face { font-family: "Figtree"; font-weight: 400 800; font-display: swap; src: url("/assets/fonts/figtree.woff2") format("woff2"); }
+@font-face { font-family: "Young Serif"; font-weight: 400; font-display: swap; src: url("/assets/fonts/young-serif.woff2") format("woff2"); }
+
 :root {
   color-scheme: light;
   /* Brand colours, from 3-sneha/brand/tokens.css */
