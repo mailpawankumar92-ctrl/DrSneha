@@ -21,6 +21,8 @@
       toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
       panel.classList.toggle("open", open);
       document.body.classList.toggle("menu-open", open);
+      // The page behind the open menu does not take focus or taps.
+      document.querySelectorAll("main, .footer, .mobile-sticky-cta, .skip-link").forEach(function (part) { part.inert = open; });
     };
 
     toggle.addEventListener("click", function () {
@@ -44,7 +46,7 @@
   }
 
   var sticky = document.querySelector(".mobile-sticky-cta");
-  var heroCta = document.querySelector('.hero .btn-primary[href="/contact"], .page-hero .btn-primary[href="/contact"]');
+  var heroCta = document.querySelector('.hero .btn-primary[href="/contact"], .page-hero .btn-primary[href="/contact"], .hm-hero .btn[href="/contact"]');
   if (sticky && heroCta && "IntersectionObserver" in window) {
     new IntersectionObserver(function (entries) {
       sticky.classList.toggle("is-hidden", entries[0].isIntersecting);
@@ -118,6 +120,52 @@
       });
     }
   });
+
+
+  // Enquiry form: a short message below each field that needs attention.
+  var form = document.querySelector(".enquiry-form");
+  if (form) {
+    form.noValidate = true;
+    var messageFor = function (field) {
+      if (field.validity.valid) return "";
+      if (field.validity.valueMissing) return field.type === "email" ? "Enter your email address." : "Enter your name.";
+      return "Enter a full email address, for example name@example.com.";
+    };
+    var showMessage = function (field) {
+      var id = field.id + "-error";
+      var note = document.getElementById(id);
+      var text = messageFor(field);
+      if (!text) {
+        if (note) note.remove();
+        field.removeAttribute("aria-invalid");
+        field.removeAttribute("aria-describedby");
+        return;
+      }
+      if (!note) {
+        note = document.createElement("p");
+        note.id = id;
+        note.className = "field-error";
+        field.insertAdjacentElement("afterend", note);
+      }
+      note.textContent = text;
+      field.setAttribute("aria-invalid", "true");
+      field.setAttribute("aria-describedby", id);
+    };
+    var required = form.querySelectorAll("input[required]");
+    required.forEach(function (field) {
+      field.addEventListener("input", function () {
+        if (field.getAttribute("aria-invalid")) showMessage(field);
+      });
+    });
+    form.addEventListener("submit", function (event) {
+      required.forEach(showMessage);
+      var first = form.querySelector('[aria-invalid="true"]');
+      if (first) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
+  }
 
   window.addEventListener("load", function () {
     var loadAnalytics = function () {
